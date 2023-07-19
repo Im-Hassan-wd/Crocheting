@@ -4,7 +4,7 @@
   "description": "<h1 align='center'>chic Crochet</h1>",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "repository": {
     "type": "git",
